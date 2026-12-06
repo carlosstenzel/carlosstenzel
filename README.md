@@ -15,4 +15,5 @@
     <img src='./bas.webp' height='80px'>
     <img src='./supersetadm.webp' height='80px'>
     <img src='./supersetdev.webp' height='80px'>
+    <img src='./prompt-builder.png' height='80px'>
 <p>
