@@ -16,10 +16,11 @@ Contributor to the [OpenJS Foundation](https://openjsf.org/) (Express.js). Based
 
 ## Trailhead
 
-Triple Star Ranger rank, Platform Foundations certification and superbadges from my [Trailblazer profile](https://www.salesforce.com/trailblazer/carlosstenzel).
+Triple Star Ranger rank, Agentblazer Innovator 2026 status, Platform Foundations certification and superbadges from my [Trailblazer profile](https://www.salesforce.com/trailblazer/carlosstenzel).
 
 <p>
     <img src='./triple-star-ranger.png' height='80px' alt='Triple Star Ranger'>
+    <img src='./agentblazer-innovator.png' height='80px' alt='Agentblazer Innovator 2026'>
     <img src='./cert-associate.png' height='80px' alt='Salesforce Platform Foundations certification'>
 </p>
 <p>
