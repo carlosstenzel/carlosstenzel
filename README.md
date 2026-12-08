@@ -34,4 +34,5 @@ Triple Star Ranger rank, Platform Foundations certification and superbadges from
     <img src='./supersetadm.webp' height='80px' alt='Admin Super Set superbadge'>
     <img src='./supersetdev.webp' height='80px' alt='Developer Super Set superbadge'>
     <img src='./prompt-builder.png' height='80px' alt='Prompt Builder Templates superbadge'>
+    <img src='./agentforce-service-agents.png' height='80px' alt='Agentforce Service Agents superbadge'>
 </p>
